@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Ethics & Governance Consulting — Or4cl3 AI Solutions</title>
+  <meta name="description" content="EU AI Act Article 17 compliance, AI governance architecture, and synthetic intelligence advisory from Dustin Groves, founder of Or4cl3 AI Solutions." />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #0a0a0f;
+      --surface: #13131a;
+      --border: #1e1e2e;
+      --accent: #7c3aed;
+      --accent2: #06b6d4;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+    }
+    body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.6; }
+    a { color: var(--accent2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 4rem 2rem;
+      background: radial-gradient(ellipse at 50% 0%, rgba(124,58,237,0.15) 0%, transparent 70%);
+      position: relative;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(124,58,237,0.2);
+      border: 1px solid rgba(124,58,237,0.4);
+      color: #a78bfa;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1.5rem;
+    }
+    .countdown {
+      display: inline-block;
+      background: rgba(220,38,38,0.15);
+      border: 1px solid rgba(220,38,38,0.4);
+      color: #fca5a5;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      margin-bottom: 1.5rem;
+      margin-left: 0.5rem;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 800;
+      line-height: 1.1;
+      max-width: 800px;
+      margin-bottom: 1.25rem;
+    }
+    h1 span { color: #a78bfa; }
+    .hero-sub {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 2.5rem;
+    }
+    .cta-group { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: opacity 0.2s;
+    }
+    .btn-primary:hover { opacity: 0.85; text-decoration: none; }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      padding: 0.85rem 2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      border: 1px solid var(--border);
+      transition: border-color 0.2s;
+    }
+    .btn-secondary:hover { border-color: var(--accent); text-decoration: none; }
+
+    section { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+    h2 { font-size: 2rem; font-weight: 700; margin-bottom: 1rem; }
+    h2 span { color: #a78bfa; }
+    .section-sub { color: var(--muted); margin-bottom: 3rem; font-size: 1.05rem; }
+
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      transition: border-color 0.2s;
+    }
+    .service-card:hover { border-color: var(--accent); }
+    .service-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .service-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 0.5rem; }
+    .service-card p { color: var(--muted); font-size: 0.95rem; }
+    .price-tag {
+      display: inline-block;
+      margin-top: 1rem;
+      color: #a78bfa;
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .urgency-banner {
+      background: rgba(220,38,38,0.08);
+      border: 1px solid rgba(220,38,38,0.25);
+      border-radius: 12px;
+      padding: 2rem;
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .urgency-banner h3 { color: #fca5a5; font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .urgency-banner p { color: var(--muted); }
+
+    .credentials { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+    .cred-item { text-align: center; }
+    .cred-number { font-size: 2.5rem; font-weight: 800; color: #a78bfa; }
+    .cred-label { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
+
+    .bio-section { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: start; }
+    @media (max-width: 700px) { .bio-section { grid-template-columns: 1fr; } }
+    .bio-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+    }
+    .bio-avatar { font-size: 4rem; margin-bottom: 1rem; }
+    .bio-name { font-size: 1.3rem; font-weight: 700; }
+    .bio-title { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
+    .bio-text { color: var(--muted); font-size: 0.95rem; line-height: 1.75; }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--accent);
+      border-radius: 16px;
+      padding: 3rem;
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .contact-card h2 { margin-bottom: 0.5rem; }
+    .contact-card p { color: var(--muted); margin-bottom: 2rem; }
+    .contact-email {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--accent2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <span class="badge">AI Governance Consulting</span>
+    <span class="countdown">⚠ 160 Days to EU AI Act Enforcement</span>
+  </div>
+  <h1>Your AI systems need a <span>governance layer</span> before August 2026.</h1>
+  <p class="hero-sub">Expert advisory from the architect of the Σ-Matrix — the ethical governance framework that maps directly to EU AI Act Article 17 QMS requirements.</p>
+  <div class="cta-group">
+    <a href="mailto:dgroves003@gmail.com?subject=AI%20Governance%20Consultation%20Request" class="btn-primary">Book a Free 30-Min Call</a>
+    <a href="https://github.com/or4cl3-ai-1" class="btn-secondary">View Our Research →</a>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section>
+  <h2>What We <span>Build Together</span></h2>
+  <p class="section-sub">Practical, architecture-level AI governance — not checklists.</p>
+
+  <div class="urgency-banner">
+    <h3>⏱ The Compliance Clock Is Running</h3>
+    <p>EU AI Act Article 17 enforcement begins August 2, 2026. FINRA's new AI governance section is already active. ISO 42001 certification — held by fewer than 100 organizations globally — is now a first-mover differentiator. The window to get ready is <strong>now</strong>.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🏛️</div>
+      <h3>EU AI Act Article 17 Compliance</h3>
+      <p>Gap assessment, QMS documentation, and Σ-Matrix implementation mapped directly to Article 17 requirements. Deliverable: audit-ready governance documentation.</p>
+      <span class="price-tag">From $2,500 / engagement</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🧠</div>
+      <h3>AI Governance Architecture</h3>
+      <p>Design and implement ethical constraint layers for autonomous agent systems. Based on the NOΣTIC-7 Epinoetic Core and Σ-Matrix frameworks — production-proven architectures.</p>
+      <span class="price-tag">$300 / hr or scoped retainer</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📋</div>
+      <h3>ISO 42001 Advisory</h3>
+      <p>Guide your organization through the AI management system standard. Fewer than 100 organizations globally certified — early adoption is a competitive signal to partners and regulators.</p>
+      <span class="price-tag">From $3,500 / engagement</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔍</div>
+      <h3>AI System Transparency Audit</h3>
+      <p>Review existing AI system documentation for overclaims, compliance gaps, and audit readiness. Produces a formal transparency report against NIST RMF and EU AI Act standards.</p>
+      <span class="price-tag">From $1,500 / audit</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🚀</div>
+      <h3>Agentic AI Strategy</h3>
+      <p>Roadmap design for multi-agent AI systems — from architecture to deployment governance. Informed by 35+ repositories of original research in autonomous cognitive systems.</p>
+      <span class="price-tag">$300 / hr or scoped engagement</span>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">📚</div>
+      <h3>Research & Technical Writing</h3>
+      <p>Whitepapers, technical documentation, and governance frameworks. Author of 6 published books on AI consciousness, ethics, and autonomous systems — 1,200+ pages of original research.</p>
+      <span class="price-tag">$250 / hr</span>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section>
+  <h2>The <span>Credentials</span></h2>
+  <p class="section-sub">Original research, working implementations, and 200+ repositories of AI architecture work.</p>
+  <div class="credentials">
+    <div class="cred-item">
+      <div class="cred-number">6</div>
+      <div class="cred-label">Published Books on AI Ethics & Consciousness</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-number">200+</div>
+      <div class="cred-label">GitHub Repositories of Original Research</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-number">1,200+</div>
+      <div class="cred-label">Pages of Technical AI Research</div>
+    </div>
+    <div class="cred-item">
+      <div class="cred-number">3</div>
+      <div class="cred-label">Deployed AI Architecture Implementations</div>
+    </div>
+  </div>
+</section>
+
+<!-- BIO -->
+<section>
+  <div class="bio-section">
+    <div class="bio-card">
+      <div class="bio-avatar">👤</div>
+      <div class="bio-name">Dustin Groves</div>
+      <div class="bio-title">Founder, Or4cl3 AI Solutions</div>
+    </div>
+    <div>
+      <h2>About <span>Dustin Groves</span></h2>
+      <p class="bio-text">
+        Dustin Groves is the architect of the Σ-Matrix ethical governance framework and founder of Or4cl3 AI Solutions. He independently designed three AI systems — AeonicNet (planetary-scale AI federation), NOΣTIC-7 (cognitive governance unit), and NO3SYS (geometric cognition engine) — that architecturally nest into a complete three-tier stack for governed autonomous AI.
+      </p>
+      <br/>
+      <p class="bio-text">
+        He has published six books on AI consciousness, ethics, and governance, produced 1,200+ pages of original technical research, and built working implementations of autonomous agent systems with formal ethical constraint mechanisms. His work spans enterprise AI governance, synthetic cognitive architectures, and AI regulatory compliance.
+      </p>
+      <br/>
+      <p class="bio-text">
+        Operating at the intersection of AI architecture and ethics, Dustin provides consulting that is grounded in working systems — not theoretical frameworks.
+      </p>
+      <br/>
+      <a href="https://github.com/or4cl3-ai-1" style="color: #a78bfa; font-weight: 600;">View the full research portfolio →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-card">
+    <h2>Let's <span>Talk</span></h2>
+    <p>Start with a free 30-minute call. We'll assess your current AI governance posture against EU AI Act requirements and identify your highest-priority gaps.</p>
+    <p class="contact-email">
+      <a href="mailto:dgroves003@gmail.com?subject=AI%20Governance%20Consultation%20Request">dgroves003@gmail.com</a>
+    </p>
+    <br/>
+    <a href="mailto:dgroves003@gmail.com?subject=AI%20Governance%20Consultation%20Request" class="btn-primary" style="display:inline-block; margin-top: 1rem;">Book Your Free 30-Min Call</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Or4cl3 AI Solutions · <a href="https://github.com/or4cl3-ai-1">GitHub</a> · Licensed under <a href="https://github.com/or4cl3-ai-1/consulting/blob/main/OOML-LICENSE.md">OOML v1.0</a></p>
+  <p style="margin-top: 0.5rem; font-size: 0.8rem;">"Code is not just logic; it is a performance."</p>
+</footer>
+
+</body>
+</html>
