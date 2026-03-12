@@ -11,3 +11,8 @@ AI Ethics & Governance Consulting by Dustin Groves.
 
 **Contact:** dgroves003@gmail.com  
 **Live:** https://or4cl3-ai-1.github.io/consulting
+
+## License
+
+This project is licensed under the **Or4cl3 Open Model License (OOML) v1.0**.
+See [LICENSE.md](LICENSE.md) for full terms.
